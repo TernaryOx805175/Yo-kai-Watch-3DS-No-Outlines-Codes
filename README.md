@@ -2,6 +2,7 @@
 I hate outlines :/
 
 Codes:
+
 Yo-kai Watch 2 PS (NA) (Made by graftic on youtube)
 
 0022D8FC E3A01000
